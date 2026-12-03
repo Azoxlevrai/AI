@@ -1,4 +1,4 @@
-Yeah this is just a cool Ai that can predict the next month
-The month.csv file is the training data
-month_predictor.keras is the AI model
-index_to_label.json transform months name to make it readable by the AI
+this is an AI made to predict the upcoming month
+if you tell it january it will answear february
+
+this is jsut a side project to understan how ai trains
